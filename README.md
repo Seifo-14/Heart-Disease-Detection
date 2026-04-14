@@ -11,7 +11,7 @@
 1-Setup Instructions
 
  1. Clone repository
-git clone https://github.com/your-username/Heart_Disease_Detection.git
+git clone https://github.com/seifo-14/Heart_Disease_Detection.git
 
  2. Go to project folder
 cd Heart_Disease_Detection
